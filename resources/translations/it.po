@@ -3,17 +3,19 @@
 # Before editing read the translation manual:
 # https://github.com/dosbox-staging/dosbox-staging/blob/main/docs/TRANSLATING.md
 #
-
 msgid ""
 msgstr ""
 "Project-Id-Version: dosbox-staging\n"
 "Report-Msgid-Bugs-To: https://github.com/dosbox-staging/dosbox-staging/issues\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "Language: it\n"
+"MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"MIME-Version: 1.0\n"
-"X-Generator: DOSBox Staging 0.84.0-alpha\n"
-
+"X-Generator: Poedit 3.10\n"
 
 #. Do not translate this, set it according to the instruction!
 #: #METADATA
@@ -24,7 +26,6 @@ msgid ""
 "Writing script used in this language, can be one of:\n"
 "Latin, Arabic, Armenian, Cherokee, Cyrillic, Georgian, Greek, Hebrew"
 msgstr "Latin"
-
 
 #: src/main.cpp:170
 #, c-format, no-wrap
@@ -5200,7 +5201,7 @@ msgstr ""
 "programma non funzioni correttamente in modalità 'auto'. Valori possibili:\n"
 "\n"
 "  auto:          La modalità più veloce e compatibile (predefinito). Dal\n"
-"                 punto di vista tecnico, equivale alla modalità '386_fast' con\n"
+"                 punto di vista tecnico, equivale alla modalità '386-fast' con\n"
 "                 il CPUID di un 486, il comportamento di un 486 per i registri\n"
 "                 CR, e le istruzioni extra di un 486.\n"
 "\n"
@@ -5211,11 +5212,11 @@ msgstr ""
 "                 sono meno rigidi, risultando in un'esecuzione molto più\n"
 "                 veloce.\n"
 "\n"
-"  386-prefetch:  Equivalente a '386_fast', ma emula accuratamente la coda di\n"
+"  386-prefetch:  Equivalente a '386-fast', ma emula accuratamente la coda di\n"
 "                 prefetch della CPU. Richiede 'core = normal'. Questa opzione è\n"
 "                 necessaria per quei programmi che modificano il proprio codice\n"
 "                 o che impiegano tecniche anti-debugging. Alcuni giochi che\n"
-"                 richiedono l'opzione '386_prefetch' sono:\n"
+"                 richiedono l'opzione '386-prefetch' sono:\n"
 "                 Contra, FIFA International Soccer (1994), Terminator 1 e\n"
 "                 X-Men: Madness in The Murderworld.\n"
 "\n"
@@ -14604,4 +14605,3 @@ msgstr "Comandi Vari"
 msgctxt "HELP_UTIL_CATEGORY_UNKNOWN"
 msgid "Unknown Command"
 msgstr "Comando Sconosciuto"
-
